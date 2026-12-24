@@ -22,7 +22,6 @@
     /* top: -3px; */
 }
 
-
 .headerCenter{
     /* background-color: blue; */
     height: 100%;
@@ -137,9 +136,74 @@
     width: 0.1px;
 }
 
+.browse{
+    /* background-color: aqua; */
+    height: 100%;
+    width: 13%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.browes-img{
+    height: 50%;
+    width: 40%;
+
+}
 
 .headerRight{
     /* background-color: brown; */
     height: 100%;
     width: 32%;
+    display: flex;
+    flex-direction: row;
+}
+
+.lastLeft{
+    height: 100%;
+    width: 42%;
+    /* background-color: bisque; */
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 7px;
+}
+
+.headerButtonLeft{
+    font-size: 16.1px;
+    font-weight: 600;
+    background-color: transparent;
+    border: none;
+    color: #afafaf;
+    transition: transform 0.3s ease;
+}
+
+.headerButtonLeft:hover{
+    transform: scale(1.05);
+    background-color:transparent ;
+    color: rgb(228, 228, 228);
+}
+
+
+.lastLine{
+    height: 100%;
+    width: 5%;
+    /* background-color: gray; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.lastLine1{
+    background-color: white;
+    width: 1px;
+    height: 39%;
+    position: relative;
+    right: -9px;
+}
+
+.lastRigth{
+    height: 100%;
+    width: 57%;
+    /* background-color: blueviolet; */
 }
