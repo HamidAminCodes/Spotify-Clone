@@ -41,6 +41,8 @@
     /* background-color: yellow; */
     height: 100%;
     width: 50%;
+    display: flex;
+    flex-direction: row;
 }
 
 .home{
@@ -73,7 +75,12 @@
     height: 65%;
 }
 
+.writingArea{
+    background-color: aqua;
+    height: 100%;
+    width: 90%;
 
+}
 
 .headerRight{
     background-color: brown;
