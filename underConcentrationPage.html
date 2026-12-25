@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This page is under concentration </title>
+    <style>
+        body{
+            background-color: black;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+
+        .text{
+            /* width: 100%; */
+            /* height: 10%; */
+            color: aqua;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: large;
+        }
+
+        .coder{
+            width: 100%;
+            height: 50%;
+        }
+
+        .back{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* background-color: blue; */
+            width: 100%;
+            height: 90px;
+        }
+        
+        .backButton{
+            height: 80%;
+            width: 30%;
+            background-color: red;
+            border: none;
+            border-radius: 90px;
+            font-size: x-large;
+            font-weight: bolder;
+        }
+
+        .backButton:hover{
+            background-color:rgb(206, 0, 0);
+        }
+
+    </style> 
+</head>
+<body>
+
+    <div class="text">
+        <h1>
+            Website is underdevelopment
+        </h1>
+    </div>
+
+    <div class="image">
+        <img src="coder.png" class="coder" alt="" >
+    </div>
+
+
+    <div class="back">
+        <button class="backButton">
+            Back to Home page
+        </button>
+    </div>
+     
+    <script>
+        const backButton = document.querySelectorAll(".backButton");
+
+        backButton.forEach(function(button) {
+        button.addEventListener("click", function() {
+        window.location.href = "index.html";
+        });
+        });
+    </script>
+
+
+</body>
+</html>

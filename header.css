@@ -74,6 +74,13 @@
     height: 65%;
 }
 
+.homeButton{
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: none;
+}
+
 .searchArea{
     height: 100%;
     width: 91%;
@@ -117,6 +124,10 @@
 .text1{
     color: #afafaf;
     font-weight: 100;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-size: 16.1px;
 }
 
 .seacrh-image{
@@ -145,10 +156,20 @@
     align-items: center;
 }
 
+.browse:hover{
+    background-color: #afafaf6b;
+    border-radius: 900%;
+}
+
 .browes-img{
     height: 50%;
     width: 40%;
 
+}
+
+.browesButton{
+    background-color: transparent;
+    border: none;
 }
 
 .headerRight{

@@ -16,10 +16,11 @@
                 <div class="emptySpace"></div>
                 <div class="search">
                     <div class="home">
-                        <div class="homeEffect">
-                            <img src="home.png" class="home-png">
-                        </div>
-
+                        <button class="homeButton">
+                            <div class="homeEffect">
+                                <img src="home.png" class="home-png">
+                            </div>
+                        </button>
                     </div>
                     <div class="searchArea">
                         <div class="writingArea">
@@ -27,13 +28,19 @@
                                 <img src="search.png" class="search-img" >
                             </div>
                             <div class="text">
-                                <h5 class="text1" >What do you want to play?</h5>
+                                <input 
+                                type="text" 
+                                class="text1" 
+                                placeholder="What do you want to play?"
+                                >
                             </div>
                             <div class="line">
                                 
                             </div>
                             <dif class="browse">
-                                <img src="browes.png" class="browes-img" >
+                                <button class="browesButton" >
+                                    <img src="browes.png" class="browes-img" >
+                                </button>
                             </dif>
                         </div>
                     </div>
@@ -55,5 +62,8 @@
                 </div>
             </div>
         </div>
+
+
+        <script src="header.js"></script>
 </body>
 </html>
