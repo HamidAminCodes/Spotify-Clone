@@ -206,4 +206,30 @@
     height: 100%;
     width: 57%;
     /* background-color: blueviolet; */
+    display: flex;
+    flex-direction: row; 
+}
+
+.headerButtonRight{
+    font-size: 16.1px;
+    font-weight: 600;
+    background-color: transparent;
+    border: none;
+    color: #afafaf;
+    transition: transform 0.3s ease;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* width: 0%; */
+    
+}
+
+#name1{
+    width: 41%;
+}
+#name2{
+    width: 25%;
+}
+#name3{
+    width: 34%;
 }
