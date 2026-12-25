@@ -208,10 +208,12 @@
     /* background-color: blueviolet; */
     display: flex;
     flex-direction: row; 
+    /* justify-content: center; */
+    align-items: center;
 }
 
 .headerButtonRight{
-    font-size: 16.1px;
+    font-size: 14.5px;
     font-weight: 600;
     background-color: transparent;
     border: none;
@@ -224,12 +226,39 @@
     
 }
 
+.headerButtonRight:hover{
+    transform: scale(1.05);
+    background-color:transparent ;
+    color: rgb(228, 228, 228);
+}
+
 #name1{
     width: 41%;
+    font-size: 14px;
+    position: relative;
+    left: 11px;
 }
+#name1 svg g {
+    stroke: #afafaf;
+}
+
 #name2{
     width: 25%;
 }
 #name3{
-    width: 34%;
+    width: 31%;
+    height: 75%;
+    background-color: white;
+    color: black;
+    border-radius: 50px;
+    font-size: ;
+    position: relative;
+    left: -0px;
+    transition: transform 0.3s ease;
+}
+
+#name3:hover{
+    transform: scale(1.05);
+    background-color:transparent ;
+    background-color: rgb(240, 240, 240);
 }
